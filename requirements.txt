@@ -1,0 +1,58 @@
+# ===============================
+# Core Framework
+# ===============================
+Django>=4.2,<5.0
+djangorestframework>=3.14
+django-cors-headers>=4.3
+
+# ===============================
+# Authentication & API Utilities
+# ===============================
+django-filter>=23.5
+django-rest-auth>=0.9
+djangorestframework-simplejwt>=5.3
+
+# ===============================
+# Database & Environment
+# ===============================
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+pytz>=2023.3
+python-dateutil>=2.8
+
+# ===============================
+# Production Deployment
+# ===============================
+gunicorn>=21.2
+whitenoise>=6.6
+
+# ===============================
+# XLSForm & Excel Support (KoBo-style)
+# ===============================
+pyxform>=1.12
+openpyxl>=3.1
+xlrd>=2.0
+pyxlsb>=1.0
+pandas>=2.1
+
+# ===============================
+# GIS, GPS & Mapping
+# ===============================
+django-leaflet>=0.29
+geopandas>=0.14
+shapely>=2.0
+
+# ===============================
+# File, Media & Image Handling
+# ===============================
+Pillow>=10.1
+
+# ===============================
+# Security & Validation
+# ===============================
+cryptography>=41.0
+
+# ===============================
+# Utilities & Performance
+# ===============================
+requests>=2.31
